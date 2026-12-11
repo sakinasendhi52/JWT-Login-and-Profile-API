@@ -137,7 +137,6 @@ practical-exam-api/
 ├── output/              # Postman & database screenshots
 │
 ├── .env                 # Not uploaded (ignored by Git)
-├── .env.example
 ├── .gitignore
 ├── package.json
 ├── server.js
@@ -149,10 +148,7 @@ practical-exam-api/
 ## ▶️ Run Locally
 
 ```bash
-git clone <your-repo-url>
 cd practical-exam-api
-npm install
-cp .env.example .env     # then fill in your own values
 npm run dev
 ```
 

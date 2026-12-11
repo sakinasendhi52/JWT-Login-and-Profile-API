@@ -193,12 +193,16 @@ The server starts at `http://localhost:5000`.
 
 ---
 
+<div align="center">
+
 ## 👨‍💻 Author
 
 **Sakina Mufaddal Sendhi**
 
-GitHub: https://github.com/sakinasendhi52
+GitHub: [Sakina Mufaddal Sendhi](https://github.com/sakinasendhi52)
 
 ---
 
 ## ⭐ Thank you for visiting this repository!
+
+</div>

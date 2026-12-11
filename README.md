@@ -195,9 +195,9 @@ The server starts at `http://localhost:5000`.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Sakina Mufaddal Sendhi**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/sakinasendhi52
 
 ---
 
